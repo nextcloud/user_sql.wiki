@@ -5,13 +5,15 @@ I’m not sure if other CMS also uses prefix in the table names?
 
 Hash algorithm: Blowfish   (there is a 'Joomla md5 encryption' but that didn`t work for me)
 
+Reverse active column: checked
+
 **Usertable**
 ```
 Table name: jos_user
 Email: email
 Password: password
 Display name:  name
-Active: block (reverse option is needed, it was present in some old version I thought?)
+Active: blocked
 ```
 
 **Grouptable**
